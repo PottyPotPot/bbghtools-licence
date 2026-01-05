@@ -1,0 +1,1 @@
+# bbghtools-licence
